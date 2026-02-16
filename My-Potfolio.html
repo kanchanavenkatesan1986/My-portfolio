@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+
+            <!-- INTRO SCREEN -->
+<div id="intro">
+    <h1>WELCOME TO MY PORTFOLIO</h1>
+    <button id="enterBtn">Open Portfolio</button>
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop >
+    <source src="./Garena Free Fire _ 3rd Anniversary New Update ( Theme Song ).mp3" type="audio/mp3">
+</audio>
+
+<!-- ===== NAV ===== -->
+<div id="rotate">
+    <div id="sub-rotate"><li id="li1" data-section="home"></li></div>
+    <ul>
+        <li id="li1" data-section="home">Home</li>
+        <li id="li2" data-section="about">About</li>
+        <li id="li3" data-section="skills">Skills</li>
+        <li id="li4" data-section="projects">Projects</li>
+    </ul>
+</div>
+
+<!-- MAIN SCREEN  -->
+
+<!-- ===== SECTIONS 1 ===== -->
+
+<section style="background-color: #000000;" id="home" class="hero-section">
+    <div style=" position: absolute; width: 99%; height: 70px; background-color:
+     rgba(255, 255, 255, 0.08);jbox-shadow:
+        0 0 40px rgba(0, 0, 0, 0.3),
+        inset 0 0 40px rgba(255,255,255,0.1); z-index: 12;top: 0px;margin: 10px;border: 1px solid rgba(255,255,255,0.2);border-radius: 5px;justify-content: space-between;">
+
+        <img style="width: 200px; padding: 10px;" src=""/>
+
+    
+    </div>    
+    
+    </div>
+
+    <video style="z-index: 2;" src="./153957-806571952_medium.mp4" autoplay muted loop playsinline class="hero-video">
+    </video>
+
+    <div class="hero-overlay"></div>
+    
+
+    <div class="hero-content">
+        <h4 style="text-align: center;"><Span style="color: rgb(255, 255, 0);">Hi</Span>' I am</h4>
+        
+        <h1 style="color: #00eaff;">PRAVEEN KUMAR V</h1>
+        <h3>Java FullStack Developer</h3><br>
+        <h5 style="font-size: 20px;color: rgb(255, 251, 0);">Youtuber , UI/UX Designer , App & Web Developer</h5><br>
+
+        <button style="padding: 10px 20px;color: white; background-color: #2f747a00; border: 3px solid white; border-radius: 10px; font-size: 20px; background-image: linear-gradient(to right, rgb(0, 255, 238) , rgb(255, 0, 0));">View Resume</button>
+
+        <br><br>
+
+        <p style="text-align: center; width: 80%;margin-left: 10%;height: auto;">My journey involves a blend of creativity, technology, and a passion for connecting with others. <br>Join me as I explore the digital realm, one project at a time!</p>
+
+    </div>
+    
+
+    <img class="profile-img" src="./IMG_0904.jpeg" />
+
+</section>
+
+<!-- ===== SECTIONS 2 ===== -->
+
+<section id="about"></section>
+<section id="skills"></section>
+<section style="background-color: #000;" id="projects">
+    <div style="width: 15%;"></div>
+
+    <div style="width: 85%;height: 100vh;background-color: #000000;display: flex; justify-content: center; align-items: center;">
+
+
+        <div style="background-color: #c8c8c889; height: 80%;width: 300px;border-radius: 10px; border: 1px solid white;margin: 10px;justify-content: center;align-items: center;">
+
+        <img style="width: 280px; height: 150px; border: 1px solid white;margin:10px 10px 2px 10px ;" src="./a2z.jpg"/>
+
+            <img style="width: 80px; height: 80px;margin: 0px 10px 10px 10px;border-radius: 5px;" src="./a2z animes.webp"/>
+            <h5>A2z Animes</h5>
+
+        </div>
+
+        <div style="width: 85%;height: 100vh;background-color: #000000;display: flex; justify-content: space-between; align-items: center;">
+
+        <div style="background-color: #c8c8c889; height: 80%;width: 300px;border-radius: 10px; border: 1px solid white;margin: 10px;justify-content: center;align-items: center;">
+
+        <img style="width: 280px; height: 150px; border: 1px solid white;margin:10px 10px 2px 10px ;" src="./a2z.jpg"/>
+
+            <img style="width: 80px; height: 80px;margin: 0px 10px 10px 10px;border-radius: 5px;" src="./VIP Movies.jpg"/>
+            <h5>VIP Movies</h5>
+
+        </div>
+
+    </div>
+</section>
+
+    
+</body>
+<style>
+    
+
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Gill Sans', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f1225,#1c1f40);
+    color:white;
+    scroll-behavior:smooth;
+    overflow-x:hidden;
+}
+
+    /* INTRO SCREEN  */
+
+    #intro{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+    transition:1s;
+}
+
+#intro h1{
+    font-family:'Orbitron',sans-serif;
+    color:#00eaff;
+    margin-bottom:10px;
+}
+
+#enterBtn{
+    padding:12px 25px;
+    border:1px solid #00eaff;
+    background:transparent;
+    color:#00eaff;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+#enterBtn:hover{
+    background:#00eaff;
+    color:#000;
+    box-shadow:0 0 20px #00eaff;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size: 25px;
+}
+
+#home{background:#1a1f3a;}
+#about{background:#20264a;}
+#skills{background:#272d5c;}
+#projects{background:#ffffff;}
+
+
+
+/* ===== CIRCLE NAV (iOS GLASS STYLE) ===== */
+#rotate{
+    z-index: 50;
+    position:fixed;
+    left:-225px;
+    top:50%;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+
+    /* Glass Effect */
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    box-shadow:
+        0 0 40px rgba(0, 0, 0, 0.3),
+        inset 0 0 40px rgba(255,255,255,0.1);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    transition: 0.4s ease;
+}
+
+/* Inner Glass Circle */
+#sub-rotate{
+    position:absolute;
+    width:225px;
+    height:225px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow:
+    0 0 40px rgba(0, 0, 0, 0.3),
+        inset 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+/* UL Circle */
+ul{
+    position:absolute;
+    width:450px;
+    height:450px;
+    list-style:none;
+    border-radius:50%;
+}
+
+/* LI Base */
+ul li{
+    padding: 14px 18px;
+    position:absolute;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition: 0.3s ease;
+
+    color: rgba(255,255,255,0.7);
+}
+
+/* Hover Effect */
+ul li:hover{
+    color:#00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* Active Glow */
+ul li.active{
+    color:#00eaff;
+    text-shadow:
+        0 0 10px #00eaff,
+        0 0 20px #00eaff,
+        0 0 40px #00eaff;
+}
+
+
+/* Position around circle */
+#li1{ right:10px; top:50%; transform:translateY(-50%); }
+#li2{ bottom:20px; left:50%; transform:translateX(-50%); }
+#li3{ left:10px; top:50%; transform:translateY(-50%); }
+#li4{ top:20px; left:50%; transform:translateX(-50%); }
+
+
+
+
+/* HERO VIDEO SECTION */
+.hero-section{
+    position:relative;
+    height:100vh;
+    width:100%;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Fullscreen Video */
+.hero-video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;     /* IMPORTANT */
+    z-index:-2;
+    opacity: 100%;
+}
+
+/* Dark overlay */
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+/* Content */
+.hero-content{
+    text-align:center;
+    z-index:2;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content h1{
+    font-size:60px;
+    font-weight:bold;
+}
+
+.hero-content h3{
+    margin-top:20px;
+    font-weight:300;
+    color:#ccc;
+}
+
+/* Profile Image */
+.profile-img{
+    position:absolute;
+    border-radius: 5px;
+    border: 3px white solid;
+    right:50px;
+    width:20%;
+    margin:20;
+    filter: drop-shadow(0 2px 20px rgb(0, 0, 0));
+    z-index:2;
+    box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+ /* SECTIONS 1  */
+
+  /* INTRO SCREEN  */
+
+
+
+</style>
+
+<script>
+
+let circle = document.getElementById("rotate");
+let items = document.querySelectorAll("ul li");
+let sections = document.querySelectorAll("section");
+
+/* Save base transform */
+let baseTransforms = {
+    li1: "translateY(-50%)",
+    li2: "translateX(-50%)",
+    li3: "translateY(-50%)",
+    li4: "translateX(-50%)"
+};
+
+/* ROTATION */
+function updateRotation(){
+
+    let rotation = window.scrollY * 0.2;
+
+    // Rotate circle
+    circle.style.transform =
+        "translateY(-50%) rotate(" + rotation + "deg)";
+
+    // Counter rotate text + keep scale if active
+    items.forEach(function(item){
+
+        let base = baseTransforms[item.id];
+        let scale = item.classList.contains("active") 
+                    ? " scale(1.2)" 
+                    : "";
+
+        item.style.transform =
+            base + 
+            " rotate(" + (-rotation) + "deg)" +
+            scale;
+    });
+}
+
+/* ACTIVE SECTION DETECT */
+function updateActiveSection(){
+
+    let currentSection = "";
+
+    sections.forEach(section => {
+
+        const rect = section.getBoundingClientRect();
+
+        if (
+            rect.top <= window.innerHeight / 2 &&
+            rect.bottom >= window.innerHeight / 2
+        ) {
+            currentSection = section.id;
+        }
+    });
+
+    items.forEach(li => li.classList.remove("active"));
+
+    if(currentSection){
+        document.querySelector(
+            'li[data-section="'+currentSection+'"]'
+        ).classList.add("active");
+    }
+}
+
+/* SCROLL */
+window.addEventListener("scroll", function(){
+    updateRotation();
+    updateActiveSection();
+});
+
+/* CLICK NAV */
+items.forEach(function(item){
+    item.addEventListener("click", function(){
+        let id = this.dataset.section;
+        document.getElementById(id).scrollIntoView({
+            behavior:"smooth"
+        });
+    });
+});
+
+const btn = document.getElementById("enterBtn");
+const intro = document.getElementById("intro");
+const music = document.getElementById("bgMusic");
+
+
+btn.addEventListener("click", () => {
+
+    music.volume = 1;   // 🔊 full volume (change if needed)
+    music.play();       // play immediately
+
+    // hide intro screen
+    intro.style.opacity = "0";
+    intro.style.pointerEvents = "none";
+
+});
+
+
+/* RUN ON LOAD */
+updateActiveSection();
+updateRotation();
+
+</script>
+
+</html>
