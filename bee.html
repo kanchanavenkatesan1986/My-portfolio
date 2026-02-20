@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfect Bee Hotel</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#8b5a2b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* Container */
+.honeycomb{
+    width:800px;
+}
+
+/* Rows */
+.row{
+    display:flex;
+    justify-content:center;
+    margin-bottom:-55px; /* 🔥 Removes vertical gap */
+}
+
+/* Shift alternate row */
+.row:nth-child(even){
+    transform:translateX(110px);
+}
+
+/* Hexagon */
+.hex{
+    width:220px;
+    height:190px;
+    background:#f4b400;
+    clip-path: polygon(
+        50% 0%,
+        100% 25%,
+        100% 75%,
+        50% 100%,
+        0% 75%,
+        0% 25%
+    );
+    margin:0 5px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    color:#333;
+}
+
+</style>
+</head>
+<body>
+
+<div class="honeycomb">
+
+    <div class="row">
+        <div class="hex">1</div>
+        <div class="hex">2</div>
+        <div class="hex">3</div>
+    </div>
+
+    <div class="row">
+        <div class="hex">4</div>
+        <div class="hex">5</div>
+        <div class="hex">6</div>
+        <div class="hex">7</div>
+    </div>
+
+    <div class="row">
+        <div class="hex">8</div>
+        <div class="hex">9</div>
+        <div class="hex">10</div>
+    </div>
+
+</div>
+
+</body>
+</html>
